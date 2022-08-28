@@ -1,5 +1,3 @@
-# Firmware
-
 ## Flashing controller
 
 For this operation you need J-Link clone programmer, like this:

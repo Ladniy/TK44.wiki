@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the TK44 wiki page!
 
 ## Features
