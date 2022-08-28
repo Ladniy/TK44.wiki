@@ -1,5 +1,3 @@
-# Build Guide
-
 Please, use [**iBom file**](https://github.com/Ladniy/TK44-info/releases/download/v1.0/ibom.html) for the correct placement of components on the PCB
 
 ![iBom Image](https://i.imgur.com/vGK9sAb.png)
@@ -26,7 +24,7 @@ Please, use [**iBom file**](https://github.com/Ladniy/TK44-info/releases/downloa
 | Hotswap Sockets    | 44  | SMD      | MX          | [3.40$ / 30](https://aliexpress.com/item/1005003166749340.html) |
 | Battery Connector  | 1   | JST 1.25 | 2 Pin       | [1.64$ / 50](https://aliexpress.com/item/10000064127272.html)   |
 | JST Male Wire      | 1   | JST 1.25 | 2 Pin       | [0.70$ / 20](https://aliexpress.com/item/1005002957075278.html) |
-| Battery            | 1   | 502035   | 300mAh      | [3.65$ / 1](https://aliexpress.comitem/1005003258617053.html)   |
+| Battery            | 1   | 502035   | 300mAh      | [3.65$ / 1](https://aliexpress.com/item/1005003258617053.html)  |
 
 
 * Holyiot module have several verison:
