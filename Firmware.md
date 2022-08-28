@@ -8,9 +8,9 @@ For this operation you need J-Link clone programmer, like this:
 
 ## Unlocking controller
 
-First of all download and install [SEGGER J-Link 6.70b](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
+First of all download and install [SEGGER J-Link **6.70b**](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
 
-And download [J-Flash project](https://github.com/Ladniy/TK44-info/releases/download/v1.0/tk44_project.jflash)
+And download [J-Flash project](https://github.com/Ladniy/TK44/releases/download/v1.0.0/tk44_project.jflash)
 
 ![Image of J-Flash](https://i.imgur.com/0X5wmET.png)
 
@@ -29,7 +29,7 @@ And download [J-Flash project](https://github.com/Ladniy/TK44-info/releases/down
 
 ## Bootloader
 
-Download [TK44 bootlader](https://github.com/Ladniy/TK44-info/releases/download/v1.0/tk44_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex)
+Download [TK44 bootlader](https://github.com/Ladniy/TK44/releases/download/v1.0.0/tk44_bootloader.hex)
 
 Move bootlader hex file into root directory (as example: C: disk for windows)
 
@@ -41,7 +41,7 @@ Move bootlader hex file into root directory (as example: C: disk for windows)
 ## Flashing Firmware
 
 * After flashing controller you need to download ZMK firmware file:
-  * [ZMK firmware]()
+  * [ZMK firmware](https://github.com/Ladniy/TK44/releases/download/v1.0.0/tk44-zmk.uf2)
   * [Or build by yourself](https://github.com/krikun98/zmk-config/tree/tk44)
 * Move file from download folder to a directory of your choice for easy access.
 * Connect PCB through USB Type-C.
