@@ -38,11 +38,18 @@ Move bootlader hex file into root directory (as example: disk C: for windows)
 * Open JFlashLite, select NRF52840_XXAA if it doesn't at program start.
 * Select bootloader and press Program Device, wait for flashing.
 
+## Building Firmware
+
+I've created special repository for more convenience:
+
+[TK44 ZMK Firmware](https://github.com/Ladniy/tk44-zmk-config)
+
+Use the instructions described in this repository
+
 ## Flashing Firmware
 
 * After flashing controller you need to download ZMK firmware file:
   * [ZMK firmware](https://github.com/Ladniy/TK44/releases/download/v1.2.0/tk44-zmk.uf2)
-  * [Or build by yourself](https://github.com/krikun98/zmk-config/tree/tk44)
 * Move file from download folder to a directory of your choice for easy access.
 * Connect PCB through USB Type-C.
 * Move tk44-zmk.uf2 file into opened explorer window (just like moving files to a USB flash drive).
